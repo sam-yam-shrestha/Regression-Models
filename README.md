@@ -175,7 +175,7 @@ The trained regression model generates predictions based on input features. Mode
 
 <p>
 GitHub:
-<a href="https://github.com/your-username">@your-username</a>
+<a href="[https://github.com/your-username](https://github.com/Samyam001)">@Samyam</a>
 </p>
 
 <h2>License</h2>
