@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: tech250
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: matplotlib>=3.11.2
+Requires-Dist: optuna>=5.1.0
+Requires-Dist: pandas>=3.1.1
+Requires-Dist: scikit-learn>=1.9.1
+Requires-Dist: seaborn>=0.13.2
+Requires-Dist: xgboost>=3.4.1
