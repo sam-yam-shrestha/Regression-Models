@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# the trained model is large (hundreds of MB): recreate it with `python main.py`
+models/*.pkl

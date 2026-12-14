@@ -1,0 +1,44 @@
+section,metric,value,ci_low,ci_high,unit
+data,n_rows,20640,,,
+data,n_train,16512,,,
+data,n_test,4128,,,
+data,n_features,8,,,
+hyperparameter,n_estimators,300,,,
+hyperparameter,max_depth,28,,,
+hyperparameter,min_samples_split,5,,,
+hyperparameter,min_samples_leaf,3,,,
+hyperparameter,max_features,0.7807645430961916,,,
+hyperparameter,max_samples,0.9485551299762885,,,
+hyperparameter,bootstrap,True,,,
+hyperparameter,criterion,squared_error,,,
+hyperparameter,random_state,42,,,
+tuning,sampler,Optuna RandomSampler,,,
+tuning,n_trials,40,,,
+tuning,best_trial,32,,,
+tuning,best_3fold_cv_rmse,49370.646691776754,,,USD
+cv_5fold_default_settings,R2,0.8187553684907659,0.809734146624967,0.8277765903565648,
+cv_5fold_default_settings,RMSE,49212.80093414356,47528.41227338418,50897.18959490294,USD
+cv_5fold_default_settings,MAE,31831.905993539105,31089.952695482098,32573.859291596113,USD
+cv_5fold_tuned_settings,R2,0.8220025546858556,0.8124528485440908,0.8315522608276203,
+cv_5fold_tuned_settings,RMSE,48768.884091650645,47016.58109968409,50521.1870836172,USD
+cv_5fold_tuned_settings,MAE,31659.065588000038,30819.007755115854,32499.12342088422,USD
+train,R2,0.9441137839938066,,,
+train,RMSE,27332.668346950108,,,USD
+train,MAE,16721.081370165495,,,USD
+train,MSE,0.07470747589643682,,,(100k USD)^2
+out_of_bag,R2,0.8277702922595414,,,
+out_of_bag,RMSE,47982.592753029305,,,USD
+out_of_bag,MAE,30967.48058107251,,,USD
+out_of_bag,MSE,0.23023292073030607,,,(100k USD)^2
+test,R2,0.8246273838248912,0.8092563172991383,0.8398396737308372,
+test,RMSE,47938.48670676389,45691.89598406607,50092.70821053929,USD
+test,MAE,30697.091492969197,29510.359010621953,31812.138162608768,USD
+test,MSE,0.22980985077345778,0.20877493637319333,0.2509279415867859,(100k USD)^2
+permutation_importance_test,MedInc,0.5188801054722927,,,drop in R2
+permutation_importance_test,Latitude,0.3730733085676121,,,drop in R2
+permutation_importance_test,Longitude,0.34251976454805116,,,drop in R2
+permutation_importance_test,AveOccup,0.19515224972823386,,,drop in R2
+permutation_importance_test,AveRooms,0.058587404239176265,,,drop in R2
+permutation_importance_test,HouseAge,0.039944639200715705,,,drop in R2
+permutation_importance_test,AveBedrms,0.009647580141319067,,,drop in R2
+permutation_importance_test,Population,0.0037010882328798013,,,drop in R2
